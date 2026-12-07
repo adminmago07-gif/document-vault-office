@@ -1,0 +1,18 @@
+REGISTRATION CERTIFICATE (SYNTHETIC TEST DATA)
+Registration No: PB 10 AB 1234
+Owner Name: Test Owner
+Father Name: Test Parent
+Vehicle Class: MOTOR CAR
+Manufacturer: Example Motors
+Model: Example X1
+Fuel Type: Petrol
+Colour: White
+Chassis No: ABC123456789
+Engine No: ENG987654321
+Registration Date: 15/01/2025
+Date of Manufacture: 01/01/2025
+Valid Upto: 14/01/2040
+Insurance: 14/01/2027
+PUC: 30/06/2027
+Registered Address: 20 Example Road, Test City, Punjab
+Hypothecation: Example Bank

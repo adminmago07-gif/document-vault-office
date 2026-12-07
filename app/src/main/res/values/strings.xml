@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Document Vault</string>
+    <string name="autofill_service_description">Uses locally stored Document Vault fields to suggest matching form values.</string>
+    <string name="autofill_label">Document Vault • %1$s</string>
+</resources>

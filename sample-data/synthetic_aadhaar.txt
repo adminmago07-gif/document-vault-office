@@ -1,0 +1,8 @@
+UIDAI AADHAAR (SYNTHETIC TEST DATA)
+Name: Test User
+DOB: 01/02/2000
+Gender: Male
+Aadhaar: 1234 5678 9012
+VID: 12345678901234
+Mobile: 9876543210
+Address: 10 Example Lane, Test City, Punjab
