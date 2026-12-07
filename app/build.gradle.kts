@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
@@ -6,7 +8,7 @@ plugins {
 }
 
 // Office APK ki signing key (repo PRIVATE rakhein). Har build isi key se sign hota hai, isliye update seedha install hota hai.
-val officeKeyProps = java.util.Properties().apply {
+val officeKeyProps = Properties().apply {
     val file = rootProject.file("keystore/keystore.properties")
     if (file.exists()) file.inputStream().use { load(it) }
 }
